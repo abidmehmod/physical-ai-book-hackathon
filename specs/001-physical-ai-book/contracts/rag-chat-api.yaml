@@ -1,0 +1,319 @@
+openapi: 3.0.3
+info:
+  title: RAG Chat API for Physical AI & Humanoid Robotics Book
+  description: API for interacting with the RAG chatbot system that answers questions based on the Physical AI & Humanoid Robotics book content
+  version: 1.0.0
+servers:
+  - url: https://api.physical-ai-book.com/v1
+    description: Production server
+  - url: https://staging-api.physical-ai-book.com/v1
+    description: Staging server
+
+paths:
+  /query:
+    post:
+      summary: Submit a question to the RAG chatbot
+      description: Submit a student query and receive a grounded response based on book content
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/StudentQuery'
+            example:
+              query: "What are the main differences between ROS 2 and ROS 1?"
+              selectedText: null
+      responses:
+        '200':
+          description: Successful response with grounded answer
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GroundedResponse'
+        '400':
+          description: Invalid query format
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '422':
+          description: Query outside book scope or cannot be answered from book content
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /query/stream:
+    post:
+      summary: Submit a question with streaming response
+      description: Submit a student query and receive a streaming grounded response based on book content
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/StudentQuery'
+      responses:
+        '200':
+          description: Streaming SSE response with grounded answer
+          content:
+            text/event-stream:
+              schema:
+                type: object
+                properties:
+                  event:
+                    type: string
+                    enum: [data, error, end]
+                  data:
+                    oneOf:
+                      - $ref: '#/components/schemas/GroundedResponseChunk'
+                      - $ref: '#/components/schemas/ErrorResponse'
+
+  /chat/history:
+    get:
+      summary: Retrieve chat history for a student
+      description: Get the history of queries and responses for a specific student
+      parameters:
+        - name: studentId
+          in: query
+          required: true
+          schema:
+            type: string
+          description: Unique identifier for the student
+        - name: limit
+          in: query
+          required: false
+          schema:
+            type: integer
+            default: 10
+          description: Number of recent conversations to return
+      responses:
+        '200':
+          description: List of recent queries and responses
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  history:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/ChatHistoryItem'
+
+  /content/search:
+    post:
+      summary: Search book content
+      description: Search for relevant content chunks based on a query
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                query:
+                  type: string
+                  description: Search query
+                  example: "navigation in ROS 2"
+                limit:
+                  type: integer
+                  default: 5
+                  description: Maximum number of content chunks to return
+              required:
+                - query
+      responses:
+        '200':
+          description: List of relevant content chunks
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  chunks:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/ContentChunk'
+                  queryId:
+                    type: string
+                    description: Unique identifier for this search query
+
+  /content/chunk:
+    post:
+      summary: Process and chunk MDX content
+      description: Process MDX content and create RAG-friendly chunks
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                content:
+                  type: string
+                  description: The MDX content to chunk
+                chapterId:
+                  type: string
+                  description: The chapter ID this content belongs to
+                moduleId:
+                  type: string
+                  description: The module ID this content belongs to
+              required:
+                - content
+                - chapterId
+                - moduleId
+      responses:
+        '200':
+          description: Successfully chunked content
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  chunks:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/ContentChunk'
+                  count:
+                    type: integer
+                    description: Number of chunks created
+
+components:
+  schemas:
+    StudentQuery:
+      type: object
+      properties:
+        query:
+          type: string
+          description: The student's question
+          example: "How does the perception system work in Isaac Sim?"
+        selectedText:
+          type: string
+          description: Optional selected text to ground the query in specific content
+          example: "The perception system in Isaac Sim uses synthetic data generation..."
+      required:
+        - query
+
+    GroundedResponse:
+      type: object
+      properties:
+        id:
+          type: string
+          description: Unique identifier for this response
+        queryId:
+          type: string
+          description: Reference to the original query
+        response:
+          type: string
+          description: The generated response text
+          example: "The perception system in Isaac Sim works by generating synthetic data..."
+        sourceChunks:
+          type: array
+          items:
+            type: string
+          description: List of content chunk IDs used to generate the response
+        groundingText:
+          type: array
+          items:
+            type: string
+          description: Specific text from book that supports the response
+        citations:
+          type: array
+          items:
+            type: string
+          description: Specific citations used in the response
+        confidence:
+          type: number
+          format: float
+          minimum: 0.0
+          maximum: 1.0
+          description: Confidence level of the response
+        timestamp:
+          type: string
+          format: date-time
+          description: When the response was generated
+      required:
+        - id
+        - queryId
+        - response
+        - sourceChunks
+        - confidence
+        - timestamp
+
+    GroundedResponseChunk:
+      type: object
+      properties:
+        id:
+          type: string
+          description: Unique identifier for this response chunk
+        queryId:
+          type: string
+          description: Reference to the original query
+        content:
+          type: string
+          description: The response content chunk
+        isFinal:
+          type: boolean
+          description: Whether this is the final chunk
+        timestamp:
+          type: string
+          format: date-time
+          description: When this chunk was generated
+
+    ContentChunk:
+      type: object
+      properties:
+        id:
+          type: string
+          description: Unique identifier for the content chunk
+        moduleId:
+          type: string
+          description: Reference to the module containing this chunk
+        chapterId:
+          type: string
+          description: Reference to the chapter containing this chunk
+        content:
+          type: string
+          description: The text content of the chunk
+        tokenCount:
+          type: integer
+          description: Number of tokens in the chunk
+        metadata:
+          type: object
+          description: Additional metadata about the content
+        relevanceScore:
+          type: number
+          format: float
+          minimum: 0.0
+          maximum: 1.0
+          description: Relevance score for this chunk relative to the query
+
+    ChatHistoryItem:
+      type: object
+      properties:
+        queryId:
+          type: string
+          description: Unique identifier for the query
+        query:
+          type: string
+          description: The original query text
+        response:
+          $ref: '#/components/schemas/GroundedResponse'
+        timestamp:
+          type: string
+          format: date-time
+          description: When the query was made
+
+    ErrorResponse:
+      type: object
+      properties:
+        error:
+          type: string
+          description: Error message
+          example: "Invalid query format"
+        code:
+          type: string
+          description: Error code
+          example: "INVALID_QUERY"
+        details:
+          type: object
+          description: Additional error details

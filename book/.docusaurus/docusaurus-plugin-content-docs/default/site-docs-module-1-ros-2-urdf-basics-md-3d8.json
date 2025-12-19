@@ -1,0 +1,26 @@
+{
+  "id": "module-1-ros2/urdf-basics",
+  "title": "URDF Basics for Humanoid Robots",
+  "description": "Introduction to URDF",
+  "source": "@site/docs/module-1-ros2/urdf-basics.md",
+  "sourceDirName": "module-1-ros2",
+  "slug": "/module-1-ros2/urdf-basics",
+  "permalink": "/module-1-ros2/urdf-basics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-1-ros2/urdf-basics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "URDF Basics for Humanoid Robots"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "rclpy: Bridging Python Agents to ROS 2",
+    "permalink": "/module-1-ros2/rclpy-bridge"
+  },
+  "next": {
+    "title": "Gazebo Physics: Gravity, Collisions",
+    "permalink": "/module-2-simulation/gazebo-physics"
+  }
+}

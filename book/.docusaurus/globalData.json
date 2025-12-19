@@ -1,0 +1,93 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "intro",
+              "path": "/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-1-ros2/nodes-topics-services",
+              "path": "/module-1-ros2/nodes-topics-services",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-1-ros2/rclpy-bridge",
+              "path": "/module-1-ros2/rclpy-bridge",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-1-ros2/urdf-basics",
+              "path": "/module-1-ros2/urdf-basics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-2-simulation/gazebo-physics",
+              "path": "/module-2-simulation/gazebo-physics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-2-simulation/sensor-simulation",
+              "path": "/module-2-simulation/sensor-simulation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-2-simulation/unity-rendering",
+              "path": "/module-2-simulation/unity-rendering",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-3-perception/isaac-sim",
+              "path": "/module-3-perception/isaac-sim",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-3-perception/nav2-movement",
+              "path": "/module-3-perception/nav2-movement",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-3-perception/vslam-navigation",
+              "path": "/module-3-perception/vslam-navigation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-4-vla/capstone-autonomous",
+              "path": "/module-4-vla/capstone-autonomous",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-4-vla/cognitive-planning",
+              "path": "/module-4-vla/cognitive-planning",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "module-4-vla/whisper-voice",
+              "path": "/module-4-vla/whisper-voice",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

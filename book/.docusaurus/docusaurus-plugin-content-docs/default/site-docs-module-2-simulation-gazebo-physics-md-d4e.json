@@ -1,0 +1,26 @@
+{
+  "id": "module-2-simulation/gazebo-physics",
+  "title": "Gazebo Physics: Gravity, Collisions",
+  "description": "Introduction to Gazebo Physics Engine",
+  "source": "@site/docs/module-2-simulation/gazebo-physics.md",
+  "sourceDirName": "module-2-simulation",
+  "slug": "/module-2-simulation/gazebo-physics",
+  "permalink": "/module-2-simulation/gazebo-physics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-2-simulation/gazebo-physics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Gazebo Physics: Gravity, Collisions"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "URDF Basics for Humanoid Robots",
+    "permalink": "/module-1-ros2/urdf-basics"
+  },
+  "next": {
+    "title": "Environment + Sensor Simulation",
+    "permalink": "/module-2-simulation/sensor-simulation"
+  }
+}

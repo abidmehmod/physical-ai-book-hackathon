@@ -1,0 +1,465 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "loadedVersions": [
+        {
+          "versionName": "current",
+          "label": "Next",
+          "banner": null,
+          "badge": false,
+          "noIndex": false,
+          "className": "docs-version-current",
+          "path": "/",
+          "tagsPath": "/tags",
+          "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs",
+          "editUrlLocalized": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/i18n/en/docusaurus-plugin-content-docs/current",
+          "isLast": true,
+          "routePriority": -1,
+          "sidebarFilePath": "D:\\project2\\book\\sidebars.js",
+          "contentPath": "D:\\project2\\book\\docs",
+          "contentPathLocalized": "D:\\project2\\book\\i18n\\en\\docusaurus-plugin-content-docs\\current",
+          "docs": [
+            {
+              "id": "intro",
+              "title": "Introduction to Physical AI & Humanoid Robotics",
+              "description": "Welcome to the comprehensive educational resource on Physical AI and Humanoid Robotics. This book covers the complete end-to-end robotics pipeline from ROS 2 fundamentals to Vision-Language-Action systems.",
+              "source": "@site/docs/intro.md",
+              "sourceDirName": ".",
+              "slug": "/intro",
+              "permalink": "/intro",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/intro.md",
+              "tags": [],
+              "version": "current",
+              "sidebarPosition": 1,
+              "frontMatter": {
+                "sidebar_position": 1
+              },
+              "sidebar": "tutorialSidebar",
+              "next": {
+                "title": "Nodes, Topics, Services",
+                "permalink": "/module-1-ros2/nodes-topics-services"
+              }
+            },
+            {
+              "id": "module-1-ros2/nodes-topics-services",
+              "title": "ROS 2 Nodes, Topics, and Services",
+              "description": "Introduction to ROS 2 Communication Architecture",
+              "source": "@site/docs/module-1-ros2/nodes-topics-services.md",
+              "sourceDirName": "module-1-ros2",
+              "slug": "/module-1-ros2/nodes-topics-services",
+              "permalink": "/module-1-ros2/nodes-topics-services",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-1-ros2/nodes-topics-services.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "sidebar_label": "Nodes, Topics, Services"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Introduction to Physical AI & Humanoid Robotics",
+                "permalink": "/intro"
+              },
+              "next": {
+                "title": "rclpy: Bridging Python Agents to ROS 2",
+                "permalink": "/module-1-ros2/rclpy-bridge"
+              }
+            },
+            {
+              "id": "module-1-ros2/rclpy-bridge",
+              "title": "rclpy: Bridging Python Agents to ROS 2",
+              "description": "Introduction to rclpy",
+              "source": "@site/docs/module-1-ros2/rclpy-bridge.md",
+              "sourceDirName": "module-1-ros2",
+              "slug": "/module-1-ros2/rclpy-bridge",
+              "permalink": "/module-1-ros2/rclpy-bridge",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-1-ros2/rclpy-bridge.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "sidebar_label": "rclpy: Bridging Python Agents to ROS 2"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Nodes, Topics, Services",
+                "permalink": "/module-1-ros2/nodes-topics-services"
+              },
+              "next": {
+                "title": "URDF Basics for Humanoid Robots",
+                "permalink": "/module-1-ros2/urdf-basics"
+              }
+            },
+            {
+              "id": "module-1-ros2/urdf-basics",
+              "title": "URDF Basics for Humanoid Robots",
+              "description": "Introduction to URDF",
+              "source": "@site/docs/module-1-ros2/urdf-basics.md",
+              "sourceDirName": "module-1-ros2",
+              "slug": "/module-1-ros2/urdf-basics",
+              "permalink": "/module-1-ros2/urdf-basics",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-1-ros2/urdf-basics.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "sidebar_label": "URDF Basics for Humanoid Robots"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "rclpy: Bridging Python Agents to ROS 2",
+                "permalink": "/module-1-ros2/rclpy-bridge"
+              },
+              "next": {
+                "title": "Gazebo Physics: Gravity, Collisions",
+                "permalink": "/module-2-simulation/gazebo-physics"
+              }
+            },
+            {
+              "id": "module-2-simulation/gazebo-physics",
+              "title": "Gazebo Physics: Gravity, Collisions",
+              "description": "Introduction to Gazebo Physics Engine",
+              "source": "@site/docs/module-2-simulation/gazebo-physics.md",
+              "sourceDirName": "module-2-simulation",
+              "slug": "/module-2-simulation/gazebo-physics",
+              "permalink": "/module-2-simulation/gazebo-physics",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-2-simulation/gazebo-physics.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "sidebar_label": "Gazebo Physics: Gravity, Collisions"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "URDF Basics for Humanoid Robots",
+                "permalink": "/module-1-ros2/urdf-basics"
+              },
+              "next": {
+                "title": "Environment + Sensor Simulation",
+                "permalink": "/module-2-simulation/sensor-simulation"
+              }
+            },
+            {
+              "id": "module-2-simulation/sensor-simulation",
+              "title": "Environment and Sensor Simulation",
+              "description": "Introduction to Sensor Simulation in Robotics",
+              "source": "@site/docs/module-2-simulation/sensor-simulation.md",
+              "sourceDirName": "module-2-simulation",
+              "slug": "/module-2-simulation/sensor-simulation",
+              "permalink": "/module-2-simulation/sensor-simulation",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-2-simulation/sensor-simulation.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "sidebar_label": "Environment + Sensor Simulation"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Gazebo Physics: Gravity, Collisions",
+                "permalink": "/module-2-simulation/gazebo-physics"
+              },
+              "next": {
+                "title": "Unity: High-Fidelity Rendering & Interaction",
+                "permalink": "/module-2-simulation/unity-rendering"
+              }
+            },
+            {
+              "id": "module-2-simulation/unity-rendering",
+              "title": "Unity: High-Fidelity Rendering and Interaction",
+              "description": "Introduction to Unity for Robotics Simulation",
+              "source": "@site/docs/module-2-simulation/unity-rendering.md",
+              "sourceDirName": "module-2-simulation",
+              "slug": "/module-2-simulation/unity-rendering",
+              "permalink": "/module-2-simulation/unity-rendering",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-2-simulation/unity-rendering.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "sidebar_label": "Unity: High-Fidelity Rendering & Interaction"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Environment + Sensor Simulation",
+                "permalink": "/module-2-simulation/sensor-simulation"
+              },
+              "next": {
+                "title": "Isaac Sim Photorealistic Simulation",
+                "permalink": "/module-3-perception/isaac-sim"
+              }
+            },
+            {
+              "id": "module-3-perception/isaac-sim",
+              "title": "Isaac Sim Photorealistic Simulation",
+              "description": "Introduction to Isaac Sim",
+              "source": "@site/docs/module-3-perception/isaac-sim.md",
+              "sourceDirName": "module-3-perception",
+              "slug": "/module-3-perception/isaac-sim",
+              "permalink": "/module-3-perception/isaac-sim",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-3-perception/isaac-sim.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "sidebar_label": "Isaac Sim Photorealistic Simulation"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Unity: High-Fidelity Rendering & Interaction",
+                "permalink": "/module-2-simulation/unity-rendering"
+              },
+              "next": {
+                "title": "Isaac ROS Pipelines: VSLAM, Navigation",
+                "permalink": "/module-3-perception/vslam-navigation"
+              }
+            },
+            {
+              "id": "module-3-perception/nav2-movement",
+              "title": "Nav2 for Bipedal Humanoid Movement",
+              "description": "Introduction to Navigation 2 for Humanoid Robots",
+              "source": "@site/docs/module-3-perception/nav2-movement.md",
+              "sourceDirName": "module-3-perception",
+              "slug": "/module-3-perception/nav2-movement",
+              "permalink": "/module-3-perception/nav2-movement",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-3-perception/nav2-movement.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "sidebar_label": "Nav2 for Bipedal Humanoid Movement"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Isaac ROS Pipelines: VSLAM, Navigation",
+                "permalink": "/module-3-perception/vslam-navigation"
+              },
+              "next": {
+                "title": "Voice-to-Action (Whisper)",
+                "permalink": "/module-4-vla/whisper-voice"
+              }
+            },
+            {
+              "id": "module-3-perception/vslam-navigation",
+              "title": "Isaac ROS Pipelines: VSLAM and Navigation",
+              "description": "Introduction to Visual SLAM and Navigation in Isaac ROS",
+              "source": "@site/docs/module-3-perception/vslam-navigation.md",
+              "sourceDirName": "module-3-perception",
+              "slug": "/module-3-perception/vslam-navigation",
+              "permalink": "/module-3-perception/vslam-navigation",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-3-perception/vslam-navigation.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "sidebar_label": "Isaac ROS Pipelines: VSLAM, Navigation"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Isaac Sim Photorealistic Simulation",
+                "permalink": "/module-3-perception/isaac-sim"
+              },
+              "next": {
+                "title": "Nav2 for Bipedal Humanoid Movement",
+                "permalink": "/module-3-perception/nav2-movement"
+              }
+            },
+            {
+              "id": "module-4-vla/capstone-autonomous",
+              "title": "Capstone: Autonomous Humanoid Pipeline",
+              "description": "Introduction to the Complete Autonomous System",
+              "source": "@site/docs/module-4-vla/capstone-autonomous.md",
+              "sourceDirName": "module-4-vla",
+              "slug": "/module-4-vla/capstone-autonomous",
+              "permalink": "/module-4-vla/capstone-autonomous",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-4-vla/capstone-autonomous.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "sidebar_label": "Capstone: Autonomous Humanoid Pipeline"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Cognitive Planning (LLMs → ROS 2 Actions)",
+                "permalink": "/module-4-vla/cognitive-planning"
+              }
+            },
+            {
+              "id": "module-4-vla/cognitive-planning",
+              "title": "Cognitive Planning with LLMs to ROS 2 Actions",
+              "description": "Introduction to Cognitive Planning in Robotics",
+              "source": "@site/docs/module-4-vla/cognitive-planning.md",
+              "sourceDirName": "module-4-vla",
+              "slug": "/module-4-vla/cognitive-planning",
+              "permalink": "/module-4-vla/cognitive-planning",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-4-vla/cognitive-planning.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "sidebar_label": "Cognitive Planning (LLMs → ROS 2 Actions)"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Voice-to-Action (Whisper)",
+                "permalink": "/module-4-vla/whisper-voice"
+              },
+              "next": {
+                "title": "Capstone: Autonomous Humanoid Pipeline",
+                "permalink": "/module-4-vla/capstone-autonomous"
+              }
+            },
+            {
+              "id": "module-4-vla/whisper-voice",
+              "title": "Voice-to-Action with Whisper",
+              "description": "Introduction to Voice-to-Action Systems",
+              "source": "@site/docs/module-4-vla/whisper-voice.md",
+              "sourceDirName": "module-4-vla",
+              "slug": "/module-4-vla/whisper-voice",
+              "permalink": "/module-4-vla/whisper-voice",
+              "draft": false,
+              "unlisted": false,
+              "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-4-vla/whisper-voice.md",
+              "tags": [],
+              "version": "current",
+              "frontMatter": {
+                "sidebar_label": "Voice-to-Action (Whisper)"
+              },
+              "sidebar": "tutorialSidebar",
+              "previous": {
+                "title": "Nav2 for Bipedal Humanoid Movement",
+                "permalink": "/module-3-perception/nav2-movement"
+              },
+              "next": {
+                "title": "Cognitive Planning (LLMs → ROS 2 Actions)",
+                "permalink": "/module-4-vla/cognitive-planning"
+              }
+            }
+          ],
+          "drafts": [],
+          "sidebars": {
+            "tutorialSidebar": [
+              {
+                "type": "doc",
+                "id": "intro"
+              },
+              {
+                "type": "category",
+                "label": "Module 1 - ROS 2: The Robotic Nervous System",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "module-1-ros2/nodes-topics-services"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-1-ros2/rclpy-bridge"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-1-ros2/urdf-basics"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              },
+              {
+                "type": "category",
+                "label": "Module 2 - Digital Twin (Gazebo & Unity)",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "module-2-simulation/gazebo-physics"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-2-simulation/sensor-simulation"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-2-simulation/unity-rendering"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              },
+              {
+                "type": "category",
+                "label": "Module 3 - AI-Robot Brain (NVIDIA Isaac™)",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "module-3-perception/isaac-sim"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-3-perception/vslam-navigation"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-3-perception/nav2-movement"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              },
+              {
+                "type": "category",
+                "label": "Module 4 - Vision-Language-Action (VLA)",
+                "items": [
+                  {
+                    "type": "doc",
+                    "id": "module-4-vla/whisper-voice"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-4-vla/cognitive-planning"
+                  },
+                  {
+                    "type": "doc",
+                    "id": "module-4-vla/capstone-autonomous"
+                  }
+                ],
+                "collapsed": true,
+                "collapsible": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "docusaurus-plugin-content-pages": {
+    "default": [
+      {
+        "type": "jsx",
+        "permalink": "/404",
+        "source": "@site/src/pages/404.js"
+      },
+      {
+        "type": "jsx",
+        "permalink": "/",
+        "source": "@site/src/pages/index.js"
+      }
+    ]
+  },
+  "docusaurus-plugin-debug": {},
+  "docusaurus-theme-classic": {},
+  "docusaurus-bootstrap-plugin": {},
+  "docusaurus-mdx-fallback-plugin": {}
+}

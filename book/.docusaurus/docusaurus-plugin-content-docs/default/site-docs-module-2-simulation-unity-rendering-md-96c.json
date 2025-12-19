@@ -1,0 +1,26 @@
+{
+  "id": "module-2-simulation/unity-rendering",
+  "title": "Unity: High-Fidelity Rendering and Interaction",
+  "description": "Introduction to Unity for Robotics Simulation",
+  "source": "@site/docs/module-2-simulation/unity-rendering.md",
+  "sourceDirName": "module-2-simulation",
+  "slug": "/module-2-simulation/unity-rendering",
+  "permalink": "/module-2-simulation/unity-rendering",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-2-simulation/unity-rendering.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Unity: High-Fidelity Rendering & Interaction"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Environment + Sensor Simulation",
+    "permalink": "/module-2-simulation/sensor-simulation"
+  },
+  "next": {
+    "title": "Isaac Sim Photorealistic Simulation",
+    "permalink": "/module-3-perception/isaac-sim"
+  }
+}

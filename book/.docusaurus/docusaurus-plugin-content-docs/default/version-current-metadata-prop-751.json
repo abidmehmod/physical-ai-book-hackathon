@@ -1,0 +1,217 @@
+{
+  "pluginId": "default",
+  "version": "current",
+  "label": "Next",
+  "banner": null,
+  "badge": false,
+  "noIndex": false,
+  "className": "docs-version-current",
+  "isLast": true,
+  "docsSidebars": {
+    "tutorialSidebar": [
+      {
+        "type": "link",
+        "label": "Introduction to Physical AI & Humanoid Robotics",
+        "href": "/intro",
+        "docId": "intro",
+        "unlisted": false
+      },
+      {
+        "type": "category",
+        "label": "Module 1 - ROS 2: The Robotic Nervous System",
+        "items": [
+          {
+            "type": "link",
+            "label": "Nodes, Topics, Services",
+            "href": "/module-1-ros2/nodes-topics-services",
+            "docId": "module-1-ros2/nodes-topics-services",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "rclpy: Bridging Python Agents to ROS 2",
+            "href": "/module-1-ros2/rclpy-bridge",
+            "docId": "module-1-ros2/rclpy-bridge",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "URDF Basics for Humanoid Robots",
+            "href": "/module-1-ros2/urdf-basics",
+            "docId": "module-1-ros2/urdf-basics",
+            "unlisted": false
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      },
+      {
+        "type": "category",
+        "label": "Module 2 - Digital Twin (Gazebo & Unity)",
+        "items": [
+          {
+            "type": "link",
+            "label": "Gazebo Physics: Gravity, Collisions",
+            "href": "/module-2-simulation/gazebo-physics",
+            "docId": "module-2-simulation/gazebo-physics",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Environment + Sensor Simulation",
+            "href": "/module-2-simulation/sensor-simulation",
+            "docId": "module-2-simulation/sensor-simulation",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Unity: High-Fidelity Rendering & Interaction",
+            "href": "/module-2-simulation/unity-rendering",
+            "docId": "module-2-simulation/unity-rendering",
+            "unlisted": false
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      },
+      {
+        "type": "category",
+        "label": "Module 3 - AI-Robot Brain (NVIDIA Isaac™)",
+        "items": [
+          {
+            "type": "link",
+            "label": "Isaac Sim Photorealistic Simulation",
+            "href": "/module-3-perception/isaac-sim",
+            "docId": "module-3-perception/isaac-sim",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Isaac ROS Pipelines: VSLAM, Navigation",
+            "href": "/module-3-perception/vslam-navigation",
+            "docId": "module-3-perception/vslam-navigation",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Nav2 for Bipedal Humanoid Movement",
+            "href": "/module-3-perception/nav2-movement",
+            "docId": "module-3-perception/nav2-movement",
+            "unlisted": false
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      },
+      {
+        "type": "category",
+        "label": "Module 4 - Vision-Language-Action (VLA)",
+        "items": [
+          {
+            "type": "link",
+            "label": "Voice-to-Action (Whisper)",
+            "href": "/module-4-vla/whisper-voice",
+            "docId": "module-4-vla/whisper-voice",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Cognitive Planning (LLMs → ROS 2 Actions)",
+            "href": "/module-4-vla/cognitive-planning",
+            "docId": "module-4-vla/cognitive-planning",
+            "unlisted": false
+          },
+          {
+            "type": "link",
+            "label": "Capstone: Autonomous Humanoid Pipeline",
+            "href": "/module-4-vla/capstone-autonomous",
+            "docId": "module-4-vla/capstone-autonomous",
+            "unlisted": false
+          }
+        ],
+        "collapsed": true,
+        "collapsible": true
+      }
+    ]
+  },
+  "docs": {
+    "intro": {
+      "id": "intro",
+      "title": "Introduction to Physical AI & Humanoid Robotics",
+      "description": "Welcome to the comprehensive educational resource on Physical AI and Humanoid Robotics. This book covers the complete end-to-end robotics pipeline from ROS 2 fundamentals to Vision-Language-Action systems.",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-1-ros2/nodes-topics-services": {
+      "id": "module-1-ros2/nodes-topics-services",
+      "title": "ROS 2 Nodes, Topics, and Services",
+      "description": "Introduction to ROS 2 Communication Architecture",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-1-ros2/rclpy-bridge": {
+      "id": "module-1-ros2/rclpy-bridge",
+      "title": "rclpy: Bridging Python Agents to ROS 2",
+      "description": "Introduction to rclpy",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-1-ros2/urdf-basics": {
+      "id": "module-1-ros2/urdf-basics",
+      "title": "URDF Basics for Humanoid Robots",
+      "description": "Introduction to URDF",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-2-simulation/gazebo-physics": {
+      "id": "module-2-simulation/gazebo-physics",
+      "title": "Gazebo Physics: Gravity, Collisions",
+      "description": "Introduction to Gazebo Physics Engine",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-2-simulation/sensor-simulation": {
+      "id": "module-2-simulation/sensor-simulation",
+      "title": "Environment and Sensor Simulation",
+      "description": "Introduction to Sensor Simulation in Robotics",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-2-simulation/unity-rendering": {
+      "id": "module-2-simulation/unity-rendering",
+      "title": "Unity: High-Fidelity Rendering and Interaction",
+      "description": "Introduction to Unity for Robotics Simulation",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-3-perception/isaac-sim": {
+      "id": "module-3-perception/isaac-sim",
+      "title": "Isaac Sim Photorealistic Simulation",
+      "description": "Introduction to Isaac Sim",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-3-perception/nav2-movement": {
+      "id": "module-3-perception/nav2-movement",
+      "title": "Nav2 for Bipedal Humanoid Movement",
+      "description": "Introduction to Navigation 2 for Humanoid Robots",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-3-perception/vslam-navigation": {
+      "id": "module-3-perception/vslam-navigation",
+      "title": "Isaac ROS Pipelines: VSLAM and Navigation",
+      "description": "Introduction to Visual SLAM and Navigation in Isaac ROS",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-4-vla/capstone-autonomous": {
+      "id": "module-4-vla/capstone-autonomous",
+      "title": "Capstone: Autonomous Humanoid Pipeline",
+      "description": "Introduction to the Complete Autonomous System",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-4-vla/cognitive-planning": {
+      "id": "module-4-vla/cognitive-planning",
+      "title": "Cognitive Planning with LLMs to ROS 2 Actions",
+      "description": "Introduction to Cognitive Planning in Robotics",
+      "sidebar": "tutorialSidebar"
+    },
+    "module-4-vla/whisper-voice": {
+      "id": "module-4-vla/whisper-voice",
+      "title": "Voice-to-Action with Whisper",
+      "description": "Introduction to Voice-to-Action Systems",
+      "sidebar": "tutorialSidebar"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "module-1-ros2/nodes-topics-services",
+  "title": "ROS 2 Nodes, Topics, and Services",
+  "description": "Introduction to ROS 2 Communication Architecture",
+  "source": "@site/docs/module-1-ros2/nodes-topics-services.md",
+  "sourceDirName": "module-1-ros2",
+  "slug": "/module-1-ros2/nodes-topics-services",
+  "permalink": "/module-1-ros2/nodes-topics-services",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/module-1-ros2/nodes-topics-services.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "sidebar_label": "Nodes, Topics, Services"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Introduction to Physical AI & Humanoid Robotics",
+    "permalink": "/intro"
+  },
+  "next": {
+    "title": "rclpy: Bridging Python Agents to ROS 2",
+    "permalink": "/module-1-ros2/rclpy-bridge"
+  }
+}

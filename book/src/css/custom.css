@@ -1,0 +1,102 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #25c2a0;
+  --ifm-color-primary-dark: #21af90;
+  --ifm-color-primary-darker: #1fa588;
+  --ifm-color-primary-darkest: #1a8870;
+  --ifm-color-primary-light: #29d5b0;
+  --ifm-color-primary-lighter: #32d8b4;
+  --ifm-color-primary-lightest: #4fddbf;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #25c2a0;
+  --ifm-color-primary-dark: #21af90;
+  --ifm-color-primary-darker: #1fa588;
+  --ifm-color-primary-darkest: #1a8870;
+  --ifm-color-primary-light: #29d5b0;
+  --ifm-color-primary-lighter: #32d8b4;
+  --ifm-color-primary-lightest: #4fddbf;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Custom styles for robotics content */
+.robotics-card {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+  background-color: var(--ifm-color-emphasis-100);
+}
+
+.robotics-card h3 {
+  margin-top: 0;
+  color: var(--ifm-color-primary);
+}
+
+/* Styles for code examples related to robotics */
+.code-block-ros {
+  border-left: 4px solid #00c853;
+}
+
+.code-block-simulation {
+  border-left: 4px solid #2979ff;
+}
+
+.code-block-ai {
+  border-left: 4px solid #d500f9;
+}
+
+/* Custom admonitions for robotics concepts */
+.admonition-robotics-tip {
+  border-color: #00c853;
+}
+
+.admonition-robotics-warning {
+  border-color: #ff9100;
+}
+
+.admonition-robotics-caution {
+  border-color: #ff1744;
+}
+
+/* Styling for concept diagrams */
+.concept-diagram {
+  text-align: center;
+  margin: 2rem 0;
+  padding: 1rem;
+  border: 1px dashed var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  background-color: var(--ifm-color-emphasis-100);
+}
+
+.concept-diagram img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Custom table styles for robotics specifications */
+.roscpp-table th,
+.roscpp-table td {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  padding: 0.5rem;
+}
+
+.roscpp-table th {
+  background-color: var(--ifm-color-emphasis-200);
+  font-weight: bold;
+}
+
+/* Floating chatbot button positioning adjustment */
+.navbar-sidebar .sidebar .menu {
+  padding-bottom: 80px; /* Make room for the chatbot */
+}
